@@ -92,7 +92,7 @@ The helper uses the `CODEX_THREAD_ID` exposed by an active Codex session and the
 ```bash
 codex-rename-session my-feature-branch
 ```
-When the helper is installed, the workflow templates direct the agent to rename the session automatically after publishing an issue branch. No manual `/rename` gate is required.
+
 
 ## Using With Claude Code
 
