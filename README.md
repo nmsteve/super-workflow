@@ -93,7 +93,6 @@ The helper uses the `CODEX_THREAD_ID` exposed by an active Codex session and the
 codex-rename-session my-feature-branch
 ```
 
-
 ## Using With Claude Code
 
 Claude Code reads `CLAUDE.md`. The template imports `AGENTS.md` so shared rules can stay in one place:
